@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+body {
+  background-color: #f4f4f5;
+  background-image: repeating-linear-gradient(
+    135deg,
+    rgba(228, 228, 231, 1) 0,
+    rgba(228, 228, 231, 1) 1px,
+    transparent 1px,
+    transparent 18px
+  );
+  color: #27272a;
+  font-family: Verdana, Geneva, sans-serif;
+  min-height: 100vh;
+}
