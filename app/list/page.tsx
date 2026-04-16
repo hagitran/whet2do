@@ -1,5 +1,6 @@
 "use client";
 
+import Link from "next/link";
 import { useEffect, useRef, useState } from "react";
 
 type Item = {
@@ -149,6 +150,7 @@ export default function ListPage() {
 
   return (
     <>
+      <Link href="/" style={{ position: "absolute", top: 4, left: 4 }} className="text-xs text-zinc-500 hover:text-zinc-800">back</Link>
       <div className="min-h-screen flex items-center justify-center px-4 py-16">
         <div className="w-full max-w-xl bg-white border border-zinc-200 px-6 py-5">
 
@@ -222,11 +224,11 @@ export default function ListPage() {
 
           {/* Input */}
           <div
-            className="flex items-center gap-2 mt-6 border border-zinc-200 px-3 py-2.5"
-            style={{
-              backgroundImage: "linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)), repeating-linear-gradient(135deg, rgba(228,228,231,1) 0, rgba(228,228,231,1) 1px, transparent 1px, transparent 18px)",
-              backgroundColor: "#f4f4f5",
-            }}
+            className="flex items-center gap-2 mt-6 border border-zinc-200 px-3 py-2.5 !bg-white"
+          // style={{
+          //   backgroundImage: "linear-gradient(rgba(255,255,255,0.45), rgba(255,255,255,0.45)), repeating-linear-gradient(135deg, rgba(228,228,231,1) 0, rgba(228,228,231,1) 1px, transparent 1px, transparent 18px)",
+          //   backgroundColor: "#f4f4f5",
+          // }}
           >
             <input
               ref={inputRef}
